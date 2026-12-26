@@ -1,0 +1,5 @@
+torch>=2.1
+numpy>=1.23
+Pillow>=9.1
+scikit-learn>=1.2
+clip @ https://github.com/openai/CLIP/archive/d05afc436d78f1c48dc0dbf8e5980a9d471f35f6.zip
