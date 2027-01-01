@@ -29,8 +29,6 @@ def fit(model, loader, lr):
             raise ValueError("Non-finite local loss")
         optimizer.zero_grad()
         loss.backward()
-        # The original trainer registers the same SGD optimizer for both modules.
-        optimizer.step()
         optimizer.step()
     return model.snapshot()
 
